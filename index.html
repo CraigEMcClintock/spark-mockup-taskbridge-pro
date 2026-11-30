@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Taskbridge Pro | Benwood, WV</title>
+  <meta name="description" content="Taskbridge Pro in Benwood, WV. Taskbridge Pro is listed as a pressure washing service on Blanche Avenue in Benwood, just down the river from Wheeling. Call when the siding, driveway, or walk is looking worn." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --deep: #0b1c2c;
+      --dark: #12344d;
+      --mid: #1a7a8c;
+      --accent: #2ec4b6;
+      --accent2: #b8efe8;
+      --sand: #eef4f6;
+      --cream: #f5fafb;
+      --ink: #12202a;
+      --muted: #4b5e68;
+      --line: rgba(20, 24, 28, 0.12);
+      --white: #ffffff;
+      --shadow: 0 18px 40px rgba(16, 20, 24, 0.12);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.55;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .skip {
+      position: absolute; left: -999px; top: 8px; background: var(--accent); color: var(--deep);
+      padding: 8px 12px; border-radius: 8px; z-index: 20;
+    }
+    .skip:focus { left: 8px; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--cream) 92%, white);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; min-height: 72px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+    .mark {
+      width: 42px; height: 42px; border-radius: 12px; color: var(--accent);
+      background: linear-gradient(160deg, var(--mid), var(--deep));
+      display: grid; place-items: center; box-shadow: 0 6px 16px rgba(0,0,0,0.22);
+      flex-shrink: 0;
+    }
+    .brand-name { font-family: Sora, Outfit, sans-serif; font-weight: 650; font-size: 1.02rem; line-height: 1.15; }
+    .brand-name span {
+      display: block; font-family: 'Source Sans 3', 'Segoe UI', system-ui, sans-serif; font-weight: 500;
+      font-size: 0.72rem; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase;
+    }
+    nav ul { display: flex; gap: 18px; list-style: none; font-size: 0.95rem; font-weight: 500; }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--mid); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; border: 0; cursor: pointer; font: inherit; font-weight: 600;
+      border-radius: 999px; min-height: 44px; padding: 10px 18px;
+    }
+    .btn-sun { background: var(--accent); color: var(--deep); }
+    .btn-sun:hover { background: var(--accent2); }
+    .btn-green { background: var(--mid); color: var(--white); }
+    .btn-green:hover { filter: brightness(1.08); }
+    .btn-ghost { background: transparent; color: var(--cream); border: 1px solid rgba(255,255,255,0.45); }
+    .menu-btn {
+      display: none; border: 1px solid var(--line); background: var(--white);
+      border-radius: 10px; width: 44px; height: 44px; cursor: pointer;
+    }
+    .hero {
+      position: relative; min-height: min(88vh, 820px);
+      color: var(--cream); display: flex; align-items: flex-end;
+    }
+    .hero-bg { position: absolute; inset: 0; overflow: hidden; }
+    .hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 55%; }
+    .hero-bg::after {
+      content: ""; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(10,16,20,0.18) 0%, rgba(10,16,20,0.45) 40%, rgba(10,16,20,0.88) 100%);
+    }
+    .hero-inner { position: relative; z-index: 1; padding: 120px 0 40px; width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    .eyebrow {
+      display: inline-block; letter-spacing: 0.12em; text-transform: uppercase;
+      font-size: 0.75rem; font-weight: 700; color: var(--accent); margin-bottom: 14px;
+    }
+    h1 {
+      font-family: Sora, Outfit, sans-serif; font-weight: 650; font-size: clamp(2.05rem, 4.6vw, 3.8rem);
+      line-height: 1.08; letter-spacing: -0.02em; max-width: 16ch;
+    }
+    .hero p.lead { margin: 18px 0 24px; font-size: 1.12rem; max-width: 42ch; color: rgba(255,250,242,0.92); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-caption { margin-top: 20px; font-size: 0.88rem; color: rgba(255,250,242,0.78); max-width: 46ch; }
+    section { padding: 72px 0; }
+    h2 { font-family: Sora, Outfit, sans-serif; font-size: clamp(1.8rem, 3vw, 2.6rem); line-height: 1.15; margin-bottom: 14px; }
+    .section-intro { color: var(--muted); max-width: 58ch; margin-bottom: 32px; font-size: 1.05rem; }
+    .about { background: var(--sand); }
+    .about-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: start; }
+    .about-card {
+      background: var(--white); border-radius: var(--radius); padding: 0 0 24px; box-shadow: var(--shadow);
+      border: 1px solid var(--line); overflow: hidden;
+    }
+    .about-card img { width: 100%; height: 220px; object-fit: cover; }
+    .about-card h3 { font-family: Sora, Outfit, sans-serif; font-size: 1.35rem; margin: 18px 22px 10px; }
+    .about-card p { margin: 0 22px; color: var(--muted); }
+    .about-card p + p { margin-top: 12px; }
+    .meta { margin: 16px 22px 0; font-size: 0.92rem; color: var(--ink); }
+    .hours-card {
+      margin-top: 22px; background: var(--white); border: 1px solid var(--line);
+      border-radius: var(--radius); padding: 18px 22px 20px;
+    }
+    .hours-card h3 { font-family: Sora, Outfit, sans-serif; font-size: 1.2rem; margin-bottom: 10px; }
+    table.hours { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+    table.hours th { text-align: left; font-weight: 600; padding: 6px 12px 6px 0; width: 40%; }
+    table.hours td { padding: 6px 0; color: var(--muted); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+    .shot { grid-column: span 2; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+    .shot.wide { grid-column: span 3; }
+    .shot img { width: 100%; height: 240px; object-fit: cover; }
+    .shot.tall img { height: 280px; }
+    figcaption { padding: 12px 14px 16px; font-size: 0.9rem; color: var(--muted); }
+    figcaption strong { display: block; color: var(--ink); font-size: 1rem; margin-bottom: 2px; }
+    .caption-note { font-size: 0.86rem; color: var(--muted); margin-top: 18px; }
+    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card {
+      background: var(--white); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card img { width: 100%; height: 160px; object-fit: cover; }
+    .card-body { padding: 18px 20px 22px; }
+    .card h3 { font-size: 1.12rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+    .why { background: var(--deep); color: var(--cream); }
+    .why .section-intro { color: rgba(255,250,242,0.78); }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .why .card { background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.1); color: var(--cream); }
+    .why .card p { color: rgba(255,250,242,0.76); }
+    .why .card-body { padding: 22px; }
+    .why .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: color-mix(in srgb, var(--accent) 20%, transparent);
+      color: var(--accent); display: grid; place-items: center; margin-bottom: 14px; font-weight: 700;
+    }
+    .cities { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      background: var(--white); border: 1px solid var(--line); border-radius: 999px;
+      padding: 8px 14px; font-weight: 600; font-size: 0.92rem;
+    }
+    .placeholder {
+      border: 1px dashed color-mix(in srgb, var(--muted) 45%, white);
+      background: repeating-linear-gradient(-45deg, var(--cream), var(--cream) 8px, var(--sand) 8px, var(--sand) 16px);
+      border-radius: var(--radius); padding: 28px; color: var(--muted);
+    }
+    .placeholder strong { display: block; color: var(--ink); margin-bottom: 6px; font-size: 0.95rem; letter-spacing: 0.06em; text-transform: uppercase; }
+    .note { font-size: 0.92rem; margin-top: 8px; }
+    .cta {
+      background: radial-gradient(800px 240px at 10% 0%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 60%), var(--sand);
+    }
+    .cta-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 36px; align-items: start; }
+    .phone-xl { font-family: Sora, Outfit, sans-serif; font-size: clamp(1.8rem, 3vw, 2.4rem); text-decoration: none; color: var(--dark); }
+    .phone-xl:hover { color: var(--mid); }
+    form {
+      background: var(--white); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow);
+      border: 1px solid var(--line); display: grid; gap: 12px;
+    }
+    label { font-size: 0.88rem; font-weight: 600; }
+    input, textarea {
+      width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+      font: inherit; background: var(--cream); min-height: 44px;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .form-note { font-size: 0.88rem; color: var(--muted); }
+    .form-success { display: none; background: #e8f4ea; color: var(--dark); border-radius: 12px; padding: 12px 14px; font-weight: 600; }
+    footer { background: var(--deep); color: rgba(255,250,242,0.8); padding: 36px 0 28px; }
+    .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-size: 0.92rem; }
+    .foot a { color: var(--accent2); text-decoration: none; }
+    .credits { margin-top: 18px; font-size: 0.78rem; line-height: 1.5; opacity: 0.75; max-width: 90ch; }
+    .credits a { color: inherit; text-decoration: underline; }
+    .sample-tag { margin-top: 14px; font-size: 0.8rem; opacity: 0.7; }
+    .mockup-by { margin-top: 10px; font-size: 0.8rem; opacity: 0.8; }
+    @media (max-width: 860px) {
+      nav ul { display: none; }
+      .menu-btn { display: inline-flex; align-items: center; justify-content: center; }
+      header.open nav ul {
+        display: flex; flex-direction: column; position: absolute; left: 0; right: 0; top: 72px;
+        background: var(--cream); padding: 16px 20px 20px; border-bottom: 1px solid var(--line); gap: 14px;
+      }
+      .about-grid, .cta-grid, .services-grid, .why-grid, .gallery-grid { grid-template-columns: 1fr; }
+      .shot, .shot.wide { grid-column: span 1; }
+      .nav-actions .btn { padding: 8px 11px; font-size: 0.82rem; }
+      .brand-name { font-size: 0.92rem; }
+      .brand-name span { display: none; }
+      section { padding: 56px 0; }
+    }
+    </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="mark"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="M11 3c0 0 6 7 6 11a6 6 0 1 1-12 0C5 10 11 3 11 3Z" fill="currentColor"/><path d="M9 14.5c.5 1.4 2 2 3.2 1.4" stroke="#fff" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+        <span class="brand-name">Taskbridge Pro<span>Pressure washing service · Benwood, WV</span></span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li><li><a href="#photos">Photos</a></li><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#area">Service area</a></li><li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-sun" href="tel:+13045592425">Call (304) 559-2425</a>
+        <button class="menu-btn" type="button" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bg">
+        <img src="photos/hero.jpg" data-fallback="https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house exterior" width="1600" height="900" />
+      </div>
+      <div class="hero-inner">
+        <p class="eyebrow">Benwood · Wheeling · Pressure washing</p>
+        <h1>A cleaner exterior for homes around Benwood and Wheeling.</h1>
+        <p class="lead">Taskbridge Pro is listed as a pressure washing service on Blanche Avenue in Benwood, just down the river from Wheeling. Call when the siding, driveway, or walk is looking worn.</p>
+        <div class="hero-actions">
+          <a class="btn btn-sun" href="tel:+13045592425">Call (304) 559-2425</a>
+          <a class="btn btn-ghost" href="sms:+13045592425">Text (304) 559-2425</a>
+        </div>
+        <p class="hero-caption">Sample photos, your project photos go here.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2>Pressure washing in the Wheeling area.</h2>
+          <p class="section-intro">Taskbridge Pro is listed on Google as a pressure washing service at 135 Blanche Ave in Benwood, West Virginia. This sample page is built from that public listing. No hours or review count were available to include here, so those sections are left off on purpose.</p>
+          <p class="section-intro">The photos on this page are demo images, not Taskbridge Pro job photos — yours can replace them anytime.</p>
+          
+          
+        </div>
+        <div class="about-card">
+          <img src="photos/photo-5.jpg" data-fallback="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a residential house" width="900" height="600" />
+          <h3>Benwood, WV</h3>
+          <p>135 Blanche Ave, Benwood, WV 26031</p>
+          <p class="meta"><a href="tel:+13045592425">(304) 559-2425</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="photos">
+      <div class="wrap">
+        <h2>What the work can look like</h2>
+        <p class="section-intro">Sample photos, your project photos go here. These are free-license demo pictures so you can see the layout — they are not Taskbridge Pro's own jobs.</p>
+        <div class="gallery-grid">
+        <figure class="shot wide">
+          <img src="photos/photo-2.jpg" data-fallback="https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house and lawn" width="1200" height="800" />
+          <figcaption><strong>Siding and a tidy lawn</strong>Sample photo, not a local job.</figcaption>
+        </figure>
+        <figure class="shot ">
+          <img src="photos/photo-3.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Shadow_of_man_pressure_washing_a_building.jpg/1920px-Shadow_of_man_pressure_washing_a_building.jpg" alt="Sample photo of a building being pressure washed" width="1200" height="800" />
+          <figcaption><strong>Pressure washing at work</strong>Sample photo of pressure washing, not a local job.</figcaption>
+        </figure>
+        <figure class="shot wide">
+          <img src="photos/photo-4.jpg" data-fallback="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house and driveway" width="1200" height="800" />
+          <figcaption><strong>Driveway and walk</strong>Sample photo of a paved driveway.</figcaption>
+        </figure>
+        <figure class="shot ">
+          <img src="photos/photo-5.jpg" data-fallback="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a residential house" width="1200" height="800" />
+          <figcaption><strong>Home exterior</strong>Sample photo, not a local job.</figcaption>
+        </figure>
+        <figure class="shot tall">
+          <img src="photos/photo-6.jpg" data-fallback="https://images.pexels.com/photos/1029599/pexels-photo-1029599.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house with a front walk" width="1200" height="800" />
+          <figcaption><strong>A well-kept house</strong>Sample photo of a house exterior.</figcaption>
+        </figure>
+        </div>
+        <p class="caption-note">Got photos of your work? Text them over and they can go on this page in place of these samples.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <h2>Services</h2>
+        <p class="section-intro">The Google listing names this business as a pressure washing service. The offerings below are typical exterior-cleaning work and can be edited to match the jobs you actually take on.</p>
+        <div class="services-grid">
+        <article class="card">
+          <img src="photos/photo-2.jpg" data-fallback="https://images.pexels.com/photos/280222/pexels-photo-280222.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house and lawn" width="800" height="500" />
+          <div class="card-body">
+            <h3>House washing</h3>
+            <p>Soft or pressure washing for siding and exterior walls to lift dirt, mildew, and staining.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="photos/photo-3.jpg" data-fallback="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Shadow_of_man_pressure_washing_a_building.jpg/1920px-Shadow_of_man_pressure_washing_a_building.jpg" alt="Sample photo of a building being pressure washed" width="800" height="500" />
+          <div class="card-body">
+            <h3>Driveways and sidewalks</h3>
+            <p>Concrete and walkways cleaned so the entry looks cared for again.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="photos/photo-4.jpg" data-fallback="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a house and driveway" width="800" height="500" />
+          <div class="card-body">
+            <h3>Decks and patios</h3>
+            <p>Outdoor living spaces cleared of grime so they&#x27;re ready to use.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="photos/photo-5.jpg" data-fallback="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1600" alt="Sample photo of a residential house" width="800" height="500" />
+          <div class="card-body">
+            <h3>Other exterior cleaning</h3>
+            <p>Fences, steps, and other hard surfaces — tell us what you take on and we&#x27;ll list it here.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="wrap">
+        <h2>Why homeowners call.</h2>
+        <p class="section-intro">This section is a starting point. We can swap in your own process, details, and photos whenever you are ready.</p>
+        <div class="why-grid">
+        <article class="card">
+          <div class="card-body">
+            <div class="icon" aria-hidden="true">01</div>
+            <h3>Right in Benwood</h3>
+            <p>A local pressure washing service, close to Wheeling and the rest of the Ohio Valley.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="icon" aria-hidden="true">02</div>
+            <h3>Easy to reach</h3>
+            <p>Call or text (304) 559-2425 when you&#x27;re ready for a cleaner exterior.</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="icon" aria-hidden="true">03</div>
+            <h3>Built to show your work</h3>
+            <p>Send job photos and they can go on this page in place of the sample pictures.</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="area">
+      <div class="wrap">
+        <h2>Service area</h2>
+        <p class="section-intro">Based in Benwood, with service in the surrounding Wheeling and Ohio Valley area. This city list is a starting point and can be tightened or expanded to match the jobs you take.</p>
+        <div class="cities"><span class="chip">Benwood</span><span class="chip">Wheeling</span><span class="chip">McMechen</span><span class="chip">Bellaire</span><span class="chip">Moundsville</span><span class="chip">Glen Dale</span><span class="chip">Shadyside</span><span class="chip">Martins Ferry</span><span class="chip">Bridgeport</span><span class="chip">Ohio Valley</span></div>
+      </div>
+    </section>
+    
+
+    <section class="cta" id="contact">
+      <div class="wrap cta-grid">
+        <div>
+          <h2>Want the house to look fresh again?</h2>
+          <p class="section-intro">Call or text to talk through the job, or leave a note with the form. This form is only a sample and does not send anything yet.</p>
+          <p><a class="phone-xl" href="tel:+13045592425">(304) 559-2425</a></p>
+          <p class="form-note" style="margin: 12px 0 18px;">Tap to call from your phone, or <a href="sms:+13045592425">send a text</a>. Photos of the job are welcome.</p>
+          <div class="hero-actions">
+            <a class="btn btn-sun" href="tel:+13045592425">Call (304) 559-2425</a>
+            <a class="btn btn-green" href="sms:+13045592425">Text (304) 559-2425</a>
+          </div>
+        </div>
+        <form id="quoteForm" action="#" method="post">
+          <label for="fname">Name</label>
+          <input id="fname" name="name" autocomplete="name" />
+          <label for="fphone">Phone</label>
+          <input id="fphone" name="phone" autocomplete="tel" />
+          <label for="fmsg">What do you need help with?</label>
+          <textarea id="fmsg" name="message"></textarea>
+          <button class="btn btn-sun" type="submit">Send a message</button>
+          <p class="form-note">This form is only a placeholder and does not send anything yet.</p>
+          <div class="form-success" id="formNote"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <strong style="color:#fff">Taskbridge Pro</strong><br />
+          135 Blanche Ave, Benwood, WV 26031<br />
+          <a href="tel:+13045592425">(304) 559-2425</a>
+        </div>
+        <div>Benwood, WV</div>
+      </div>
+      <p class="sample-tag">Sample homepage for review — not the live site. Sample photos, your project photos go here.</p>
+      <p class="mockup-by">Mockup by Spark Digital Services</p>
+      <p class="credits">Photo credits (demo images, not Taskbridge Pro jobs): A clean house exterior — sample photo via Pexels, Pexels License. https://www.pexels.com/photo/106399/; Siding and a tidy lawn — sample photo via Pexels, Pexels License. https://www.pexels.com/photo/280222/; Pressure washing at work — photo: Krr005, Wikimedia Commons, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File%3AShadow_of_man_pressure_washing_a_building.jpg; Driveway and walk — sample photo via Pexels, Pexels License. https://www.pexels.com/photo/259588/; Home exterior — sample photo via Pexels, Pexels License. https://www.pexels.com/photo/1396122/; A well-kept house — sample photo via Pexels, Pexels License. https://www.pexels.com/photo/1029599/;</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.querySelectorAll("img[data-fallback]").forEach(function (img) {
+        function useFallback() {
+          if (img.getAttribute("data-fellback")) return;
+          img.setAttribute("data-fellback", "1");
+          img.src = img.getAttribute("data-fallback");
+        }
+        img.addEventListener("error", useFallback);
+        if (img.complete && img.naturalWidth === 0) useFallback();
+      });
+      var header = document.querySelector("header");
+      var menuBtn = document.getElementById("menuBtn");
+      menuBtn.addEventListener("click", function () {
+        header.classList.toggle("open");
+      });
+      document.querySelectorAll("nav a").forEach(function (a) {
+        a.addEventListener("click", function () { header.classList.remove("open"); });
+      });
+      document.getElementById("quoteForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        var note = document.getElementById("formNote");
+        note.style.display = "block";
+        note.textContent = "This form is only a placeholder and does not send anything yet.";
+      });
+    })();
+  </script>
+</body>
+</html>
